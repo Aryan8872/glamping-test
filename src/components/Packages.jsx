@@ -5,9 +5,7 @@ import check from "../assets/check.jpeg"
 import StaggerTitle from './animation/StaggerTitle'
 const Packages = () => {
 
-    useEffect(() => {
-        const timeline = gsap.timeline()
-    }, [])
+
     return (
         <div className='flex flex-col gap-5 bg-white px-8 lg:px-12'>
             <span className='mt-36'>Our Packages </span>
